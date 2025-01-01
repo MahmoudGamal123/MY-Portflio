@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+      integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="img/logo_icon.png" />
+    <title>Gemi | FrontEnd</title>
+  </head>
+  <body>
+    <div class="bg-lines">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <header>
+      <nav class="container">
+        <a class="logo" href="#">
+          <img src="img/logo_icon.png" alt="logo" />
+          <span>Portfolio</span>
+        </a>
+        <div class="links" id="links">
+          <a class="logo" href="#">
+            <img src="img/logo_icon.png" alt="logo" />
+            <span>Portfolio</span>
+          </a>
+          <span class="close-menu" onclick="openNavMenu()"><i class="fa-solid fa-xmark"></i></span>
+          <a class="active-link" href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Services</a>
+          <a href="#">Projects</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="social">
+          <a href=""><i class="fa-brands fa-github"></i> </a>
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+          <a href=""><i class="fa-brands fa-linkedin"></i></a>
+          <span class="menu-icon" onclick="openNavMenu()" ><i class="fa-solid fa-bars"></i></span>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="div-text">
+          <h4>Hello I'm</h4>
+          <h1><span>Mahmoud G</span></h1>
+          <h2>FrontEnd Web Developer</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit
+            commodi eius tempore cumque. Mollitia fugiat incidunt quae molestias
+            atque nam culpa sed minus, ducimus id unde ea! Corrupti, maiores
+            molestias!
+          </p>
+          <div class="btns">
+            <a class="btn">Hire Me</a>
+            <a href="img/Mahmoud-Gamal-Resume.pdf" download class="btn-no-bg"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+
+        <div class="div-img">
+          <img src="img/home.png" alt="" class="person" />
+          <img src="img/bg_img_home.png" alt="" class="bg-img" />
+        </div>
+      </div>
+    </section>
+    <section class="about">
+      <div class="container">
+        <div class="about-contan">
+          <div class="about-info">
+            <h4>About Me</h4>
+            <h1><span>I'm Developer</span></h1>
+            <h3>I Develop Application That Help People</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+              corporis totam sint? Nemo fugit unde a deserunt impedit officia,
+              voluptates rerum voluptas quisquam perspiciatis quos inventore ea
+              accusamus, aliquam ipsam!
+            </p>
+            <div class="about-list">
+              <ul>
+                <li><i class="fa-solid fa-check"></i>Wep Development</li>
+
+                <li><i class="fa-solid fa-check"></i>Ui Development</li>
+              </ul>
+              <ul>
+                <li><i class="fa-solid fa-check"></i>React Developer</li>
+
+                <li><i class="fa-solid fa-check"></i>Node Developer</li>
+              </ul>
+            </div>
+            <div class="about-btn">
+              <a href="img/Mahmoud-Gamal-Resume.pdf" download class="btn"
+                >Download CV</a
+              >
+            </div>
+          </div>
+          <div class="about-img">
+            <img class="about-imgage" src="img/about.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="container">
+        <div class="top-section">
+          <h2>Explore My Popular<span> Projects</span></h2>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <i class="fa-solid fa-pen-ruler"></i>
+            <h4>Web Design</h4>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quo eum
+              deleniti, perferendis quos mollitia quis?
+            </p>
+            <a class="btn">Hire Me</a>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-rocket"></i>
+            <h4>Web Development</h4>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quo eum
+              deleniti, perferendis quos mollitia quis?
+            </p>
+            <a class="btn">Hire Me</a>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h4>Web Performance</h4>
+            <p>
+              Optimizing web performance ensures your site loads quickly and
+              runs smoothly. Techniques like lazy loading, caching, and
+              minification can greatly improve user experience.
+            </p>
+            <a class="btn">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects">
+      <div class="container">
+        <div class="top-section">
+          <h2>Explore My Popular<span> Projects</span></h2>
+        </div>
+        <div class="project-card">
+          <div class="proj-img">
+            <img src="img/project1.jpg" alt="" />
+          </div>
+          <div class="info-project">
+            <h4>Project Design</h4>
+            <h2>Project Name is</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem,
+              molestiae!
+            </p>
+            <a class="icon-link" href="">
+              <i class="fa-solid fa-arrow-up"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-card project-box-2">
+          <div class="proj-img">
+            <img src="img/project2.jpg" alt="" />
+          </div>
+          <div class="info-project">
+            <h4>Project Design</h4>
+            <h2>Project Name is</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem,
+              molestiae!
+            </p>
+            <a class="icon-link" href="">
+              <i class="fa-solid fa-arrow-up"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="proj-img">
+            <img src="img/project3.jpg" alt="" />
+          </div>
+          <div class="info-project">
+            <h4>Project Design</h4>
+            <h2>Project Name is</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem,
+              molestiae!
+            </p>
+            <a class="icon-link" href="">
+              <i class="fa-solid fa-arrow-up"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-card project-box-2">
+          <div class="proj-img">
+            <img src="img/project4.jpg" alt="" />
+          </div>
+          <div class="info-project">
+            <h4>Project Design</h4>
+            <h2>Project Name is</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem,
+              molestiae!
+            </p>
+            <a class="icon-link" href="">
+              <i class="fa-solid fa-arrow-up"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="top-section">
+        <h2>Explore My Popular<span> Projects</span></h2>
+      </div>
+      <div class="container">
+        <div class="social-account">
+          <h2>Follow Me</h2>
+          <div class="my-links">
+            <a href="mailto:gemigamal123@gmail.com"><i class="fa-regular fa-envelope"></i>gemigamal123@gmail.com</a>
+            <a href="tel:+201099657483"><i class="fa-solid fa-phone"></i>01099657483</a>
+            <a href="https://github.com/MahmoudGamal123/" target="_blank"><i class="fa-brands fa-github"></i>MahmoudGamal123</a>
+            <a href="https://www.linkedin.com/in/mahmoudGaamal" target="_blank"><i class="fa-brands fa-linkedin"></i>mahmoudGaamal</a>
+            <a href="https://www.twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i>@Mahmoud89057918</a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i>gemy5329</a>
+          </div>
+        </div>
+        <form method="post" action="https://api.sheetmonkey.io/form/jGeavW6LSBWzks6xHhwaNC">
+          <div class="inputs-form">
+            <input type="text" placeholder="Full Name" name="Name" required>
+            <input type="text" placeholder="Email" name="Email" required>
+            <input type="text" placeholder="Mobile Number" name="Phone" >
+            <input type="text" placeholder="Subject" name="Supject">
+
+            <textarea name="message" id="" placeholder="Your Message Here ....."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
